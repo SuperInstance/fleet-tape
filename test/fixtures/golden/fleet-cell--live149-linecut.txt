@@ -1,0 +1,3 @@
+RESULT tape=test/fixtures/live149-linecut.jsonl
+RESULT records=149 verified=YES head_hash=3bc119a83d8477761ba21e55a5b75cccbb1812c72c39a67326eb3f37d3f22d7f
+exit=0

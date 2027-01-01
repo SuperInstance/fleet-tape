@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/home/caseydigennaro/fleet-handoff/data/unoq-witness/verify_tape.py", line 111, in <module>
+    sys.exit(main(sys.argv))
+             ^^^^^^^^^^^^^^
+  File "/home/caseydigennaro/fleet-handoff/data/unoq-witness/verify_tape.py", line 97, in main
+    result = verify(args[0])
+             ^^^^^^^^^^^^^^^
+  File "/home/caseydigennaro/fleet-handoff/data/unoq-witness/verify_tape.py", line 29, in verify
+    for lineno, rec in iter_records(tape_path):
+  File "/home/caseydigennaro/fleet-handoff/data/unoq-witness/tape.py", line 80, in iter_records
+    with open(tape_path, "r", encoding="utf-8") as fh:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/caseydigennaro/fleet-tape/test/fixtures/golden/../../live149-linecut.jsonl'
+exit=1

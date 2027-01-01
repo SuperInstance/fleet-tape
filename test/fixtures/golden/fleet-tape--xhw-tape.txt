@@ -1,0 +1,3 @@
+RESULT tape=test/fixtures/xhw-tape.jsonl
+RESULT records=3 verified=YES head_hash=bff72288e0617080fc0f1e0bec32a9270dbf333680475bf1914f16e4f6a946ae
+exit=0

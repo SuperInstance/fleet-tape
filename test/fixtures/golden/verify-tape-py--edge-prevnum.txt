@@ -1,0 +1,6 @@
+tape:     /home/caseydigennaro/fleet-tape/test/fixtures/edge/prevnum.jsonl
+records:  1
+head:     f06da855352f9e30cb842a8d28a6679238f6430fd1aa7fcd9c26692a3d83472f
+verified: NO
+  ERROR line 1: broken chain
+exit=1

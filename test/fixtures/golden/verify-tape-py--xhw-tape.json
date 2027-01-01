@@ -1,0 +1,8 @@
+{
+  "errors": [],
+  "head_hash": "bff72288e0617080fc0f1e0bec32a9270dbf333680475bf1914f16e4f6a946ae",
+  "records": 3,
+  "tape": "/home/caseydigennaro/fleet-tape/test/fixtures/xhw-tape.jsonl",
+  "verified": true
+}
+exit=0

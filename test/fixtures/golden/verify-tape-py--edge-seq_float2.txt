@@ -1,0 +1,5 @@
+tape:     /home/caseydigennaro/fleet-tape/test/fixtures/edge/seq_float2.jsonl
+records:  1
+head:     8b83da6ed5a43c0eb9cc3a8194a7f06025959f5fddcb2b65d518264609ef9f4f
+verified: YES
+exit=0

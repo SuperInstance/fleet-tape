@@ -1,0 +1,3 @@
+RESULT tape=test/fixtures/unoq-tape.jsonl
+RESULT records=5 verified=YES head_hash=7080c0202d8ffaa2ed7c8690b3a3963ce39c13407021c35e3bae518b99ed60a6
+exit=0

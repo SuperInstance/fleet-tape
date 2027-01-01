@@ -1,0 +1,3 @@
+RESULT tape=test/fixtures/live150-tape.jsonl
+RESULT records=150 verified=YES head_hash=76c4994256ef0f74e95dceb167beeea87d4b0732a88aaad84812ad3b61c61745
+exit=0

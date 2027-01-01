@@ -1,0 +1,6 @@
+tape:     /home/caseydigennaro/fleet-tape/test/fixtures/edge/dupkey2.jsonl
+records:  1
+head:     febdec4fcbbf8972440b3e0f71e596cc990f38e7dce2b2ee1c482c9b939c2dfe
+verified: NO
+  ERROR line 1: hash mismatch
+exit=1

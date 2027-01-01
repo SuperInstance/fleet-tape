@@ -1,0 +1,3 @@
+RESULT tape=test/fixtures/edge/prevnum.jsonl
+RESULT records=1 verified=YES head_hash=f06da855352f9e30cb842a8d28a6679238f6430fd1aa7fcd9c26692a3d83472f
+exit=0

@@ -1,0 +1,5 @@
+RESULT tape=test/fixtures/edge/seq_str2.jsonl
+RESULT records=1 verified=NO head_hash=b130ddd0f9a3cfa0f6f25c8cd9a66c036fb0ef28ebe940fdc9d7d032dc05275e
+RESULT first_broken=line:1 non-numeric seq 
+ERROR line=1 non-numeric seq 
+exit=1

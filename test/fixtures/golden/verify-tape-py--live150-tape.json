@@ -1,0 +1,8 @@
+{
+  "errors": [],
+  "head_hash": "76c4994256ef0f74e95dceb167beeea87d4b0732a88aaad84812ad3b61c61745",
+  "records": 150,
+  "tape": "/home/caseydigennaro/fleet-tape/test/fixtures/live150-tape.jsonl",
+  "verified": true
+}
+exit=0

@@ -1,0 +1,2 @@
+RESULT error=io detail=line 1: bad JSON: unexpected byte '+' at offset 117
+exit=2

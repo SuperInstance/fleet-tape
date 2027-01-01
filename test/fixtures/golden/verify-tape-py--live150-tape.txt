@@ -1,0 +1,5 @@
+tape:     /home/caseydigennaro/fleet-tape/test/fixtures/live150-tape.jsonl
+records:  150
+head:     76c4994256ef0f74e95dceb167beeea87d4b0732a88aaad84812ad3b61c61745
+verified: YES
+exit=0

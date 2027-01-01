@@ -1,0 +1,2 @@
+RESULT error=io detail=line 1: bad JSON: invalid number "1000.5."
+exit=2
