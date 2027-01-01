@@ -29,9 +29,7 @@ Gem::Specification.new do |spec|
   spec.metadata["changelog_uri"] = "https://github.com/SuperInstance/fleet-tape/blob/main/CHANGELOG.md"
   spec.metadata["bug_tracker_uri"] = "https://github.com/SuperInstance/fleet-tape/issues"
 
-  spec.files = Dir[
-    "lib/**/*.rb" "exe/fleet-tape" "LICENSE.txt" "README.md" "CHANGELOG.md"
-  ]
+  spec.files = Dir["lib/**/*.rb", "exe/fleet-tape", "LICENSE.txt", "README.md", "CHANGELOG.md"]
   spec.bindir = "exe"
   spec.executables = ["fleet-tape"]
   spec.require_paths = ["lib"]

@@ -122,7 +122,7 @@ producer that emits `"seq": 0.0` **passes the Python verifier but fails
 fleet-cell and fleet-tape**. All four implementations agree on every real
 artifact (unoq/xhw/live150/tampered) and on the truncation classes.
 
-## Verification chain (0.1.0)
+## Verification chain (0.1.1; 0.1.0 yanked for packaging defect, code identical)
 
 - KAT gate: 43/43 canonical vectors byte-exact; `verify` outputs
   **byte-identical to fleet-cell** on 12/12 fixture+probe goldens (diff

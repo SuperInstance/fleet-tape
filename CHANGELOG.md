@@ -3,7 +3,18 @@
 All notable changes to fleet-tape are documented here. The format follows
 Keep a Changelog; the project adheres to Semantic Versioning.
 
-## [0.1.0] - 2027-01-01
+## [0.1.1] - 2027-01-01
+
+Packaging fix — **0.1.0 was yanked from RubyGems** minutes after release:
+its gemspec used C-style adjacent string literals inside `Dir[...]`, which
+Ruby does not concatenate, so the shipped package contained only
+`exe/fleet-tape` (no `lib/`). Library code is byte-identical to 0.1.0.
+
+- `spec.files` now uses an explicit glob array; release is verified by
+  unpacking the DOWNLOADED gem (file inventory + full test suite + CLI run
+  against the scratch-installed copy).
+
+## [0.1.0] - 2027-01-01 (yanked — packaging defect only)
 
 Initial release: the fourth independent implementation of the fleet tape
 trust surface (after fleet-cell/Rust, verify_tape.py/Python, tape-walk.js).
